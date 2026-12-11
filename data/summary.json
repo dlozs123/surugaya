@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10 22:47:07",
+ "generated_at": "2026-12-11 10:53:37",
  "image_base": "https://surugaya.flan.uno",
  "baseline": {
   "date": null,
@@ -234,6 +234,10 @@
   {
    "date": "2026-12-10",
    "count": 44
+  },
+  {
+   "date": "2026-12-11",
+   "count": 302
   }
  ],
  "rounds_all": [],
